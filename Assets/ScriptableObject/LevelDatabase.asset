@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 272c61afcbd4522469feb1d6568b90ca, type: 3}
+  m_Name: LevelDatabase
+  m_EditorClassIdentifier: 
+  levelPrefabs:
+  - {fileID: 3299291166197823619, guid: 0211341a73005ea42bc97229cd64db63, type: 3}
+  - {fileID: 2358747197130535364, guid: fe28f5ffa2e36514a8bab6ef1a690ea5, type: 3}
+  - {fileID: 1597455880919340324, guid: 160ae419d8cfe4245b498cd22d707bbe, type: 3}
+  - {fileID: 1597455880919340324, guid: e860ca3e82210a948b25fa3aa0f11699, type: 3}
+  - {fileID: 1597455880919340324, guid: ec31bd5d96f24344992c7d0cc19fe409, type: 3}
+  levelRotateMax: 1400000014000000190000001400000014000000
+  defaultLevelRotateMax: 20
+  defaultUnlockedLevelCount: 1
